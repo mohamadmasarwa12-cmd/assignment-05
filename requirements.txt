@@ -1,0 +1,2 @@
+crewai==1.14.7
+python-dotenv
